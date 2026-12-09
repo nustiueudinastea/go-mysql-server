@@ -17,7 +17,7 @@ package procedures
 import (
 	ast "github.com/dolthub/vitess/go/vt/sqlparser"
 
-	"github.com/dolthub/go-mysql-server/sql"
+	"github.com/nustiueudinastea/go-mysql-server/sql"
 )
 
 // SubStatementError returns the error for |stmt| if it may not run as part of another statement, as in a trigger or a
