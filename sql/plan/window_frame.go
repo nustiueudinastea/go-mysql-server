@@ -3,8 +3,8 @@ package plan
 import (
 	"fmt"
 
-	"github.com/dolthub/go-mysql-server/sql"
-	agg "github.com/dolthub/go-mysql-server/sql/expression/function/aggregation"
+	"github.com/nustiueudinastea/go-mysql-server/sql"
+	agg "github.com/nustiueudinastea/go-mysql-server/sql/expression/function/aggregation"
 )
 
 //go:generate go run ../../optgen/cmd/optgen/main.go -out window_frame.og.go -pkg plan frame window_frame.go

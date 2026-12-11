@@ -22,9 +22,9 @@ import (
 	"github.com/dolthub/vitess/go/vt/proto/query"
 	go_errors "gopkg.in/src-d/go-errors.v1"
 
-	"github.com/dolthub/go-mysql-server/sql"
-	"github.com/dolthub/go-mysql-server/sql/hash"
-	"github.com/dolthub/go-mysql-server/sql/plan"
+	"github.com/nustiueudinastea/go-mysql-server/sql"
+	"github.com/nustiueudinastea/go-mysql-server/sql/hash"
+	"github.com/nustiueudinastea/go-mysql-server/sql/plan"
 )
 
 type updateIter struct {

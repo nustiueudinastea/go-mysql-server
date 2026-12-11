@@ -53,7 +53,7 @@ Add **go-mysql-server** as a dependency to your project. In the
 directory with the `go.mod` file, run:
 
 ```
-go get github.com/dolthub/go-mysql-server@latest
+go get github.com/nustiueudinastea/go-mysql-server@swarmion-20261211b
 ```
 
 To implement ICU-compatible regexes, `go-mysql-server` has a dependency on
@@ -86,13 +86,13 @@ import (
 
 	"github.com/dolthub/vitess/go/vt/proto/query"
 
-	sqle "github.com/dolthub/go-mysql-server"
-	"github.com/dolthub/go-mysql-server/memory"
-	"github.com/dolthub/go-mysql-server/server"
-	"github.com/dolthub/go-mysql-server/sql"
-	"github.com/dolthub/go-mysql-server/sql/analyzer"
-	"github.com/dolthub/go-mysql-server/sql/types"
-	"github.com/dolthub/go-mysql-server/sql/variables"
+	sqle "github.com/nustiueudinastea/go-mysql-server"
+	"github.com/nustiueudinastea/go-mysql-server/memory"
+	"github.com/nustiueudinastea/go-mysql-server/server"
+	"github.com/nustiueudinastea/go-mysql-server/sql"
+	"github.com/nustiueudinastea/go-mysql-server/sql/analyzer"
+	"github.com/nustiueudinastea/go-mysql-server/sql/types"
+	"github.com/nustiueudinastea/go-mysql-server/sql/variables"
 )
 
 // This is an example of how to implement a MySQL server.

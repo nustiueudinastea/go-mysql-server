@@ -23,8 +23,8 @@ import (
 	"github.com/dolthub/vitess/go/vt/proto/query"
 	"github.com/google/uuid"
 
-	"github.com/dolthub/go-mysql-server/sql"
-	"github.com/dolthub/go-mysql-server/sql/types"
+	"github.com/nustiueudinastea/go-mysql-server/sql"
+	"github.com/nustiueudinastea/go-mysql-server/sql/types"
 )
 
 // Global state for UUID_SHORT function

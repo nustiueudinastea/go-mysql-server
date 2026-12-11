@@ -17,7 +17,7 @@ package sorters
 import (
 	"fmt"
 
-	"github.com/dolthub/go-mysql-server/sql"
+	"github.com/nustiueudinastea/go-mysql-server/sql"
 )
 
 // ValueRowSorter sorts sql.ValueRows. It's RowSorter but for sql.ValueRow instead of sql.Row
