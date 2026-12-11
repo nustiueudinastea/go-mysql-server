@@ -1,4 +1,4 @@
-//go:build cgo && !gms_pure_go
+//go:build cgo && gms_cgo_icu
 
 package regex
 
