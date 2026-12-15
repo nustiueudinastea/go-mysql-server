@@ -48,7 +48,7 @@ jobs:
 
   test-dolt:
     needs: setup
-    if: needs.setup.outputs.skip == 'false'
+    if: github.repository == 'dolthub/go-mysql-server' && needs.setup.outputs.skip == 'false'
     runs-on: ubuntu-latest
     env:
       TZ: "America/Los_Angeles"
@@ -96,7 +96,7 @@ jobs:
 
   test-doltgresql:
     needs: setup
-    if: needs.setup.outputs.skip == 'false'
+    if: github.repository == 'dolthub/go-mysql-server' && needs.setup.outputs.skip == 'false'
     runs-on: ubuntu-latest
     steps:
       - name: Set timezone for Unix

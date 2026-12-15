@@ -14,7 +14,7 @@
 
 package variables
 
-import "github.com/dolthub/go-mysql-server/sql"
+import "github.com/nustiueudinastea/go-mysql-server/sql"
 
 // NewEngineVariables creates independent system and status registries for one
 // engine. A bundle can be shared by sessions belonging to that engine.
