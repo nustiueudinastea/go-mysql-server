@@ -25,7 +25,7 @@ import (
 	vsql "github.com/dolthub/vitess/go/mysql"
 	"github.com/stretchr/testify/require"
 
-	"github.com/dolthub/go-mysql-server/server"
+	"github.com/nustiueudinastea/go-mysql-server/server"
 )
 
 // catastrophicRegexQuery backtracks for hours without regexp_time_limit, so it only stops early when cancelled.

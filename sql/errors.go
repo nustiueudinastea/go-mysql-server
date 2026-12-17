@@ -21,7 +21,7 @@ import (
 	"github.com/dolthub/vitess/go/mysql"
 	"gopkg.in/src-d/go-errors.v1"
 
-	"github.com/dolthub/go-mysql-server/internal/regex"
+	"github.com/nustiueudinastea/go-mysql-server/internal/regex"
 )
 
 // ErrInvalidJson is returned when a JSON string doesn't represent valid JSON.
