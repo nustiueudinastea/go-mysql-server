@@ -26,10 +26,10 @@ import (
 // as internal/regex. Doltgres builds its parser with cgo disabled.
 func TestBuildWithoutCgo(t *testing.T) {
 	cmd := exec.Command("go", "build",
-		"github.com/dolthub/go-mysql-server/sql",
-		"github.com/dolthub/go-mysql-server/sql/types",
-		"github.com/dolthub/go-mysql-server/sql/expression",
-		"github.com/dolthub/go-mysql-server/sql/expression/function/vector",
+		"github.com/nustiueudinastea/go-mysql-server/sql",
+		"github.com/nustiueudinastea/go-mysql-server/sql/types",
+		"github.com/nustiueudinastea/go-mysql-server/sql/expression",
+		"github.com/nustiueudinastea/go-mysql-server/sql/expression/function/vector",
 	)
 	cmd.Env = append(os.Environ(), "CGO_ENABLED=0")
 	out, err := cmd.CombinedOutput()

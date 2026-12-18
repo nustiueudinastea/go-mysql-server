@@ -23,7 +23,7 @@ import (
 	vsql "github.com/dolthub/vitess/go/mysql"
 	"github.com/stretchr/testify/require"
 
-	"github.com/dolthub/go-mysql-server/server"
+	"github.com/nustiueudinastea/go-mysql-server/server"
 )
 
 // TestGetLockKillQuery checks that KILL QUERY stops a GET_LOCK that is waiting for a lock held by another session.
